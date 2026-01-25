@@ -1,4 +1,4 @@
-name: mon_premiere_app
+name: sunutask
 description: "Application de gestion de projet et tache - cours flutter L3GL promo 2025/2026"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -15,7 +15,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   # Stockage en local pour l'onboarding et les préférences
   shared_preferences: ^2.5.4
-  #Generation d'Ids unique
+  # Generation d'Ids unique
   uuid: ^4.5.2
 
 dev_dependencies:
@@ -26,5 +26,5 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-   - assets/images
-   - assets/images/onboarding/
+    - assets/images/
+    - assets/images/onboarding/
