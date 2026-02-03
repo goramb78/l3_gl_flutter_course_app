@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 
-void main() {
+import 'services/storage_service.dart';
+
+void main() async{
+  WidgetsFlutterBinding.ensureInitialized();
+  await StorageService.instance.init();
   runApp(const MyApp());
 }
 
